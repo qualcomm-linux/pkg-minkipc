@@ -17,6 +17,7 @@ override_dh_auto_configure:
 	-DDISTRO_USER=_securemsm \
 	-DDISTRO_GROUP=_securemsm \
 	-DBUILD_PKCS11=OFF \
+	-DBUILD_MANPAGES=ON \
 	-DPLUGIN_DIR=/usr/lib/$(DEB_HOST_MULTIARCH)/qtee-supplicant
 
 # Not part of the default dh sequence before compat 14.
