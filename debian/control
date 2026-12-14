@@ -10,6 +10,7 @@ Build-Depends:
  help2man,
  libcbor-dev,
  libqcomtee-dev,
+ lowdown,
  mink-idl-compiler,
  pkgconf,
 Homepage: https://github.com/qualcomm/minkipc
