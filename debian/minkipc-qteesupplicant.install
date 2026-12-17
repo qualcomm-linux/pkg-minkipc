@@ -8,3 +8,4 @@ usr/lib/systemd/system/qteesupplicant.service
 usr/lib/systemd/system/sfsconfig.service
 usr/lib/udev/rules.d/99-qcomtee-udev.rules
 usr/libexec/sfs_config
+usr/share/man/man7/minkipc-systemd-services.7
